@@ -1,0 +1,11 @@
+task_name,priority,deadline,execution_time,profit
+Design UI,4,5,2,80
+Write Backend API,5,4,2,100
+Database Schema,3,3,1,65
+Testing,4,7,2,75
+Deployment,5,8,1,90
+Documentation,2,6,2,50
+Bug Fixing,5,5,1,95
+Code Review,3,4,1,60
+Presentation Prep,4,9,2,85
+Research,2,2,1,40
